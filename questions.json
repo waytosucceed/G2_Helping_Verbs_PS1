@@ -1,0 +1,250 @@
+{
+  "heading": "G2_Helping Verb",
+  "topics": [
+    {
+      "heading": "Helping Verb",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "What's the helping verb in 'The children were laughing loudly'?",
+    "options": [
+      { "text": "the" },
+      { "text": "children" },
+      { "text": "were" },
+      { "text": "laughing" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "Identify the helping verb:<br> 'I have read this book before.'",
+    "options": [
+      { "text": "I" },
+      { "text": "have" },
+      { "text": "read" },
+      { "text": "book" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Which is the helping verb in 'The cat was chasing a mouse'?",
+    "options": [
+      { "text": "the" },
+      { "text": "cat" },
+      { "text": "was" },
+      { "text": "chasing" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "Spot the helping verb:<br> 'We are having fun.'",
+    "options": [
+      { "text": "we" },
+      { "text": "are" },
+      { "text": "having" },
+      { "text": "fun" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Choose the correct spelling:",
+    "options": [
+      { "text": "Quick" },
+      { "text": "Qwick" },
+      { "text": "Queck" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "Look at the image and choose the correct word:<br><img width='40%' src='./assests/images/1.png'>",
+    "options": [
+      { "text": "Smartphone" },
+      { "text": "Computer" },
+      { "text": "Television" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "What's the helping verb in 'He has finished his meal'?",
+    "options": [
+      { "text": "he" },
+      { "text": "has" },
+      { "text": "finished" },
+      { "text": "meal" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Find the helping verb:<br> 'I am feeling happy.'",
+    "options": [
+      { "text": "am" },
+      { "text": "I" },
+      { "text": "feeling" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "Choose the correct pair:<br> 'They were singing loudly'?",
+    "options": [
+      { "text": "they - helping verb" },
+      { "text": "were - helping verb" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Identify the helping verb:<br> 'The flowers are blooming.'",
+    "options": [
+      { "text": "the" },
+      { "text": "flowers" },
+      { "text": "are" },
+      { "text": "blooming" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": "What's the helping verb in 'She has won the race'?",
+    "options": [
+      { "text": "she" },
+      { "text": "race" },
+      { "text": "won" },
+      { "text": "has" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": "Spot the noun:<br> 'I was dreaming about whales.'",
+    "options": [
+      { "text": "I" },
+      { "text": "was" },
+      { "text": "dreaming" },
+      { "text": "whales" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": "Which is the helping verb in 'We have visited the zoo'?",
+    "options": [
+      { "text": "we" },
+      { "text": "have" },
+      { "text": "visited" },
+      { "text": "zoo" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "Find the helping verb:<br> 'The dog is wagging its tail.'",
+    "options": [
+      { "text": "the" },
+      { "text": "dog" },
+      { "text": "is" },
+      { "text": "wagging" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "Choose the correct spelling:",
+    "options": [
+      { "text": "Setence" },
+      { "text": "Santence" },
+      { "text": "Sentence" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": "In the sentence 'The fish are swimming in the pond,' which word is the helping verb?",
+    "options": [
+      { "text": "The" },
+      { "text": "fish" },
+      { "text": "are" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": "What is the helping verb in 'The cake was baked by my mom'?",
+    "options": [
+      { "text": "was" },
+      { "text": "cake" },
+      { "text": "The" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "In 'The leaves were falling from the trees,' which word is the helping verb?",
+    "options": [
+      { "text": "The" },
+      { "text": "leaves" },
+      { "text": "were" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": "What is the helping verb in 'We are building a sandcastle'?",
+    "options": [
+      { "text": "We" },
+      { "text": "are" },
+      { "text": "building" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "In 'The students have finished their projects,' what is the helping verb?",
+    "options": [
+      { "text": "The" },
+      { "text": "students" },
+      { "text": "have" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 21,
+    "question": "What does the word 'gathering' mean?",
+    "options": [
+      { "text": "Giving something to someone" },
+      { "text": "Collecting things or bringing them together" },
+      { "text": "Breaking something apart" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "Choose the correct sentence using 'offering.'",
+    "options": [
+      { "text": "The boy is offering his friend a slice of cake." },
+      { "text": "The boy is gathering his toys." },
+      { "text": "The boy is rebuilding his tower." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 23,
+    "question": "What does 'rebuild' mean?",
+    "options": [
+      { "text": "To break something" },
+      { "text": "To build something again" },
+      { "text": "To decorate something" }
+    ],
+    "answer": 1
+  }
+]
+
+    }
+  ]
+}
